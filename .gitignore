@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Training outputs
+runs/
+
+# Calibration generated artifacts
+data/calibracion/calibracion_estereo.npz
+
+# Optional: local camera captures (uncomment if you do not want to version photos)
+# data/calibracion/muestras_calibracion/
+
+# Optional: model weights (keep commented if you want to upload weights)
+# models/*.pt
