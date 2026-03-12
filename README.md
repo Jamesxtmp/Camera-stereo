@@ -49,6 +49,7 @@ robot_control/
 
 requirements_robot_ia.txt
 README.md
+tomar_fotos.py               # Script aislado recomendado para capturar dataset
 ```
 
 ## Instalacion rapida (Windows PowerShell)
@@ -98,6 +99,26 @@ python tools/latas.py
 python apps/deteccion_ia_tiempo_real.py
 ```
 
+## Captura de dataset para IA
+
+Para tomar fotos que luego se usaran en el entrenamiento, el script recomendado es el aislado `tomar_fotos.py`.
+
+Motivo:
+- Evita dependencias con el resto del proyecto.
+- Usa el enfoque mas simple que resulto estable con tu camara.
+- Solo hace tres cosas: abrir camara, mostrar vista combinada y guardar foto al presionar `S`.
+
+Uso:
+
+```powershell
+python tomar_fotos.py
+```
+
+Comportamiento:
+- Muestra solo una ventana con la imagen combinada completa.
+- Guarda las fotos en `fotos/` junto al script.
+- Teclas: `S` guardar, `Q` salir.
+
 ## Funciones por script
 
 `apps/deteccion_ia_tiempo_real.py`
@@ -115,6 +136,11 @@ python apps/deteccion_ia_tiempo_real.py
 - Puede validar tablero en ambas camaras (`--check-board`).
 - Guarda en `data/calibracion/muestras_calibracion/` por defecto.
 - Atajos: `S` guardar, `A` auto, `Q` salir.
+
+`tomar_fotos.py`
+- Script aislado para capturar dataset de entrenamiento.
+- Muestra solo la imagen combinada completa.
+- Guarda fotos limpias en `fotos/` sin depender del resto del proyecto.
 
 `tools/proceso.py`
 - Lee fotos de `data/calibracion/muestras_calibracion/`.
